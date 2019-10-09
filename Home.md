@@ -1,1 +1,1 @@
-Welcome to the Subham wiki!
+Find Your true Love Only At [Rishte Banao](https://www.rishtebanao.in/). Calculate Your Love Percentage With [Love Calculator](https://www.rishtebanao.in/love-calculator/).
